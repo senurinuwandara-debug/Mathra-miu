@@ -1,0 +1,6 @@
+{
+  "name": "Mathra Keyboard",
+  "description": "A native Android InputMethodService keyboard with English QWERTY, Sinhala layout, themes, and private on-device typing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

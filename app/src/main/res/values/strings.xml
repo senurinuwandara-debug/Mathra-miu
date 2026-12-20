@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">Mathra Keyboard</string>
+    <string name="ime_name">Mathra Keyboard</string>
+    <string name="subtype_en_us">English (US)</string>
+    <string name="subtype_si_lk">සිංහල (Unicode)</string>
+    <string name="subtype_si_phonetic">සිංහල (Phonetic / Singlish)</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_stylish">Stylish</string>
+    <string name="nav_preview">Preview</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="brand_title">Mathra</string>
+    <string name="brand_subtitle">Smart Keyboard · Phase 6</string>
+    <string name="hero_badge">34 Themes · 60 Styles · Smart Tools</string>
+    <string name="hero_headline">Smart English, Sinhala &amp; Singlish typing</string>
+    <string name="hero_body">Real InputMethodService with phonetic transliteration, word predictions, shortcuts, stickers, emoji search, manual clipboard, and optional voice typing.</string>
+    <string name="status_ready">Ready to type</string>
+    <string name="status_enabled_not_default">Enabled · Not default</string>
+    <string name="status_disabled">Setup needed</string>
+    <string name="step_1_title">1. Enable Keyboard</string>
+    <string name="step_1_done">Mathra is enabled in system settings</string>
+    <string name="step_1_todo">Turn on Mathra Keyboard in Android settings</string>
+    <string name="step_2_title">2. Select Default</string>
+    <string name="step_2_done">Active as your current default keyboard</string>
+    <string name="step_2_todo">Choose Mathra from the input method picker</string>
+    <string name="action_enable_keyboard">Enable Keyboard</string>
+    <string name="action_select_default">Select Default</string>
+    <string name="action_open_settings">Manage in Settings</string>
+    <string name="test_field_title">Try Your Live Keyboard</string>
+    <string name="test_field_subtitle">Tap below to test English, Sinhala Unicode, Singlish phonetic, suggestions, and spacebar swipe.</string>
+    <string name="test_field_placeholder">Type English, සිංහල, or “kohomada”…</string>
+    <string name="test_field_clear">Clear</string>
+    <string name="test_field_password_label">Password Privacy Test</string>
+    <string name="test_field_password_hint">Suggestions, autocorrect &amp; learning turn off here</string>
+    <string name="quick_themes_title">Keyboard Themes</string>
+    <string name="quick_themes_subtitle">Live preview updates across apps</string>
+    <string name="privacy_title">Private Typing, Opt-In Online Tools</string>
+    <string name="privacy_body">Typed text and passwords are never uploaded. Mic and internet are strictly opt-in for user-triggered voice typing and Tenor GIF search.</string>
+    <string name="privacy_badge_no_net">Opt-In GIFs</string>
+    <string name="privacy_badge_no_pass">No Passwords</string>
+    <string name="privacy_badge_no_learn">Local Only</string>
+
+    <!-- Preview Screen -->
+    <string name="preview_title">Keyboard Preview</string>
+    <string name="preview_subtitle">Try English, Sinhala Unicode, Singlish phonetic, suggestions &amp; spacebar swipe</string>
+    <string name="preview_buffer_label">Sandbox Buffer</string>
+    <string name="preview_hint">Tap keys below or switch to Singlish and type “kohomada”.</string>
+    <string name="preview_mode_english">English</string>
+    <string name="preview_mode_sinhala">සිංහල</string>
+    <string name="preview_mode_phonetic">Singlish</string>
+    <string name="preview_mode_symbols">Symbols</string>
+    <string name="preview_mode_emoji">Emoji</string>
+    <string name="preview_mode_stylish">Stylish</string>
+    <string name="preview_notice">Real apps use InputMethodService with composing text via InputConnection.</string>
+
+    <!-- Stylish Studio (Phase 04) -->
+    <string name="stylish_title">Stylish Text</string>
+    <string name="stylish_unicode_notice">Uses Unicode character substitution and decorative wrappers (no fonts installed). Sinhala characters are always preserved safely.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Keyboard Settings</string>
+    <string name="settings_subtitle">Personalize smart typing, height, layouts &amp; privacy</string>
+    <string name="settings_section_theme">Theme Studio</string>
+    <string name="settings_section_typing">Smart Typing &amp; Feel</string>
+    <string name="settings_section_languages">Languages &amp; Layouts</string>
+    <string name="settings_section_privacy">Privacy &amp; Safety</string>
+    <string name="settings_suggestions_title">Word Suggestions</string>
+    <string name="settings_suggestions_desc">Show English &amp; Sinhala predictions above keys</string>
+    <string name="settings_autocorrect_title">Basic Autocorrection</string>
+    <string name="settings_autocorrect_desc">Fix common English typos on space (undo with backspace)</string>
+    <string name="settings_space_swipe_title">Spacebar Language Swipe</string>
+    <string name="settings_space_swipe_desc">Swipe left or right on spacebar to switch languages</string>
+    <string name="settings_haptics_title">Key Haptic Feedback</string>
+    <string name="settings_haptics_desc">Gentle tactile tap on keypress (no permission needed)</string>
+    <string name="settings_popup_title">Key Preview Popup</string>
+    <string name="settings_popup_desc">Show enlarged floating key bubble while pressing</string>
+    <string name="settings_caps_title">Auto-Capitalize Sentences</string>
+    <string name="settings_caps_desc">Shift automatically at sentence start (except passwords)</string>
+    <string name="settings_number_row_title">Show Number Row</string>
+    <string name="settings_number_row_desc">Keep 1–0 pinned above letter keys</string>
+    <string name="settings_height_title">Keyboard Height</string>
+    <string name="settings_height_compact">Compact</string>
+    <string name="settings_height_normal">Standard</string>
+    <string name="settings_height_tall">Comfort</string>
+    <string name="settings_lang_en">English (US) · QWERTY</string>
+    <string name="settings_lang_en_desc">Full letters, shift, caps lock, suggestions &amp; autocorrect</string>
+    <string name="settings_lang_si">Sinhala (සිංහල) · Unicode</string>
+    <string name="settings_lang_si_desc">Vowels, consonants, pillam, yansaya, rakaransaya &amp; symbols</string>
+    <string name="settings_lang_phonetic">Sinhala (Singlish) · Phonetic</string>
+    <string name="settings_lang_phonetic_desc">Type “kohomada” or “ayubowan” to convert live into Sinhala</string>
+    <string name="settings_privacy_guaranteed">Guaranteed On-Device</string>
+    <string name="settings_privacy_note">Password, PIN, visible password, and incognito fields automatically turn off suggestions, autocorrect, and auto-capitalization.</string>
+    <string name="settings_system_title">System Keyboard Shortcuts</string>
+
+    <!-- Accessibility -->
+    <string name="cd_hero_illustration">Cute caramel teddy bear peeking over colorful rounded keyboard keys</string>
+    <string name="cd_privacy_illustration">Cute teddy bear hugging a sage mint privacy shield</string>
+    <string name="cd_key_shift">Shift</string>
+    <string name="cd_key_caps">Caps Lock</string>
+    <string name="cd_key_backspace">Backspace</string>
+    <string name="cd_key_space">Space. Swipe or hold to switch language</string>
+    <string name="cd_key_enter">Enter</string>
+    <string name="cd_key_emoji">Emoji panel</string>
+    <string name="cd_key_stylish">Stylish text panel</string>
+    <string name="cd_key_language">Switch language. Hold for language menu</string>
+    <string name="cd_key_symbols">Switch symbols</string>
+    <string name="cd_key_letters">Switch to letters</string>
+    <string name="cd_key_hide">Hide keyboard</string>
+    <string name="lang_picker_title">Choose Keyboard Language</string>
+</resources>
